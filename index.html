@@ -1,0 +1,956 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The 2026 draft Australian Dietary Guidelines, explained</title>
+<meta name="description" content="A friendly, interactive guide to the 2026 draft Australian Dietary Guidelines: the five recommendations, daily and weekly amounts, limits, food waste and how to have your say.">
+<meta name="theme-color" content="#1f5a37">
+<link rel="canonical" href="https://australian-dietary-guidelines-2026.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_AU">
+<meta property="og:site_name" content="2026 draft Australian Dietary Guidelines, explained">
+<meta property="og:title" content="The 2026 draft Australian Dietary Guidelines, explained">
+<meta property="og:description" content="Five recommendations, daily and weekly amounts, plan your own week. An interactive guide to the NHMRC draft, open for public comment until 18 February 2027.">
+<meta property="og:url" content="https://australian-dietary-guidelines-2026.vercel.app/">
+<meta property="og:image" content="https://australian-dietary-guidelines-2026.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustrated vegetables, fish, eggs and nuts beside the title: the 2026 draft Australian Dietary Guidelines, explained">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The 2026 draft Australian Dietary Guidelines, explained">
+<meta name="twitter:description" content="Five recommendations, daily and weekly amounts, plan your own week. Open for public comment until 18 February 2027.">
+<meta name="twitter:image" content="https://australian-dietary-guidelines-2026.vercel.app/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='36' r='24' fill='%23c8402a'/%3E%3Cpath d='M32 14c-2-6-8-8-12-6 4 0 7 2 8 6-5-2-10 0-12 4 6-2 10-1 12 2 2-3 6-4 12-2-2-4-5-6-8-4z' fill='%231f5a37'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#fbf6ea; --card:#fffdf7; --ink:#1c2b21; --muted:#4d5b50;
+  --green:#1f5a37; --green-d:#143d25; --green-l:#dcebd2; --green-m:#7fb069;
+  --tomato:#c23b22; --tomato-l:#f8ddd5; --citrus:#f3b33d; --citrus-l:#fdefc9;
+  --line:#e6dcc3; --radius:20px;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif",Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 var(--sans)}
+img,svg{max-width:100%}
+a{color:var(--green);text-underline-offset:3px}
+a:hover{color:var(--tomato)}
+:focus-visible{outline:3px solid var(--tomato);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1080px,100% - 2rem);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--green);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:0}
+h1,h2,h3{font-family:var(--serif);line-height:1.12;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(2.3rem,8.5vw,4.4rem);color:var(--green-d)}
+h2{font-size:clamp(1.7rem,5.4vw,2.6rem);color:var(--green-d)}
+h3{font-size:1.2rem}
+p{margin:.5rem 0}
+.eyebrow{font:700 .78rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--tomato);margin-bottom:.7rem}
+section{padding:3.2rem 0}
+.sec-head{max-width:46rem;margin-bottom:1.6rem}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.draft-badge{display:inline-flex;gap:.5rem;align-items:center;background:var(--citrus);color:#3a2800;font-weight:700;font-size:.85rem;padding:.4rem .8rem;border-radius:99px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+svg.i{width:1em;height:1em;vertical-align:-.12em}
+.bar{background:var(--green-d);color:#fff;font-size:.88rem}
+.bar .wrap{display:flex;gap:.6rem;justify-content:space-between;align-items:center;padding:.55rem 0;flex-wrap:wrap}
+.bar a{color:#fff}
+.bar strong{color:var(--citrus)}
+.hero{padding:2.2rem 0 1rem;position:relative;overflow:hidden}
+.hero-grid{display:grid;gap:1.6rem;align-items:center}
+.hero p.lead{font-size:clamp(1.1rem,3.4vw,1.35rem);max-width:34rem;margin:1rem 0 1.2rem}
+.hero p.lead b{color:var(--tomato)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;margin:1.2rem 0 0;padding:0;list-style:none}
+.stats li{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:.7rem .9rem}
+.stats b{display:block;font:700 1.55rem/1.1 var(--serif);color:var(--green)}
+.stats span{font-size:.85rem;color:var(--muted)}
+.stall{width:100%;height:auto;display:block}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem}
+.btn{appearance:none;border:2px solid var(--green);background:var(--green);color:#fff;font:700 1rem var(--sans);padding:.75rem 1.2rem;border-radius:99px;cursor:pointer;text-decoration:none;display:inline-flex;gap:.5rem;align-items:center;min-height:46px}
+.btn:hover{background:var(--green-d);color:#fff}
+.btn.ghost{background:transparent;color:var(--green)}
+.btn.ghost:hover{background:var(--green-l);color:var(--green-d)}
+.recs{display:grid;gap:.8rem;align-items:start}
+details.rec{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:box-shadow .2s,border-color .2s}
+details.rec[open]{border-color:var(--green);box-shadow:0 8px 24px rgba(31,90,55,.12)}
+details.rec summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto;gap:.8rem;align-items:center;padding:1rem;min-height:72px}
+details.rec summary::-webkit-details-marker{display:none}
+.num{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--green);color:#fff;font:700 1.4rem var(--serif)}
+.rec:nth-child(2) .num{background:var(--tomato)}
+.rec:nth-child(3) .num{background:#9a6410}
+.rec:nth-child(4) .num{background:#7a4b94}
+.rec:nth-child(5) .num{background:#1f6d85}
+.rec h3{font-size:1.1rem}
+.rec .sub{display:block;font:400 .88rem var(--sans);color:var(--muted);margin-top:.15rem}
+.chev{width:28px;height:28px;border-radius:50%;background:var(--green-l);display:grid;place-items:center;transition:transform .25s}
+.chev svg{width:14px;height:14px}
+details[open] .chev{transform:rotate(180deg)}
+.rec .body{border-top:1.5px dashed var(--line);margin:0 1rem;padding:.9rem 0 .4rem}
+.rec ul{padding-left:1.1rem;margin:.4rem 0}
+.rec li{margin:.25rem 0}
+.rec .tip{background:var(--citrus-l);border-radius:12px;padding:.6rem .8rem;font-size:.92rem;margin:.7rem 0 .8rem}
+.note-older{margin-top:1rem;font-size:.95rem;color:var(--muted)}
+.glance{background:linear-gradient(180deg,transparent,var(--green-l) 12%,var(--green-l) 88%,transparent)}
+.g-grid{display:grid;gap:1rem}
+.g-card h3{display:flex;gap:.5rem;align-items:center;margin-bottom:.2rem}
+.g-card .big{font:700 2.1rem/1 var(--serif);color:var(--green)}
+.g-card .big small{font:600 .95rem var(--sans);color:var(--muted)}
+.bowl-wrap{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.bowl-wrap svg{width:170px;height:auto;flex:none}
+.seg{cursor:pointer;transition:transform .2s;transform-origin:100px 100px}
+.seg:hover,.seg:focus{transform:scale(1.04)}
+.legend{list-style:none;padding:0;margin:0;font-size:.95rem}
+.legend li{display:flex;gap:.5rem;align-items:center;margin:.2rem 0}
+.dot{width:14px;height:14px;border-radius:50%;flex:none}
+.bars{display:grid;gap:.75rem;margin-top:.8rem}
+.bar-row{display:grid;grid-template-columns:7.6rem 1fr;gap:.6rem;align-items:center}
+.bar-row .lbl{font-size:.9rem;font-weight:600;line-height:1.2}
+.bar-row .lbl small{display:block;font-weight:400;color:var(--muted)}
+.track{position:relative;height:30px;background:#f1ead6;border-radius:99px;overflow:hidden}
+.fill{position:absolute;inset:0 auto 0 0;border-radius:99px;display:flex;align-items:center;justify-content:flex-end;padding-right:.5rem;font:700 .8rem var(--sans);color:#fff;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.fill.range{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.25) 0 6px,transparent 6px 12px)}
+.val{position:absolute;top:50%;transform:translateY(-50%);font:700 .82rem var(--sans);color:var(--ink);padding-left:.4rem;white-space:nowrap}
+.scale-note{font-size:.85rem;color:var(--muted);margin-top:.6rem}
+.handful{display:flex;flex-wrap:wrap;gap:4px;margin:.5rem 0}
+.cups{display:grid;grid-template-columns:repeat(5,1fr);gap:.4rem;margin:.7rem 0;max-width:340px}
+.cup{appearance:none;background:none;border:0;padding:0;cursor:pointer;line-height:0}
+.cup svg{width:100%;height:auto;display:block}
+.cup .water{transition:transform .35s;transform-origin:50% 100%;transform-box:fill-box;transform:scaleY(0)}
+.cup[aria-pressed="true"] .water{transform:scaleY(1)}
+.cup:hover svg .glass{stroke:var(--green)}
+.cups-status{font-weight:600}
+.pill{display:inline-block;border-radius:99px;padding:.15rem .6rem;font-size:.82rem;font-weight:700}
+.pill.ok{background:var(--green-l);color:var(--green-d)}
+.pill.warn{background:var(--citrus-l);color:#6b4600}
+.pill.over{background:var(--tomato-l);color:#8c2412}
+.week-static{display:grid;gap:.9rem}
+.wk{display:grid;grid-template-columns:auto 1fr;gap:.2rem .9rem;align-items:center}
+.wk .ic{grid-row:span 3}
+.wk b{font:700 1.4rem/1.1 var(--serif);color:var(--green)}
+.wk .t{font-weight:700}
+.wk .d{grid-column:2;color:var(--muted);font-size:.9rem}
+.planner{padding:1rem}
+.planner-head{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;align-items:center}
+.mini-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.btn.sm{padding:.45rem .9rem;font-size:.88rem;min-height:40px}
+.verdict{border-radius:16px;padding:.8rem 1rem;margin:.9rem 0;font-weight:600;background:var(--green-l);color:var(--green-d);display:flex;gap:.6rem;align-items:center}
+.verdict.some{background:var(--citrus-l);color:#5a3b00}
+.verdict.bad{background:var(--tomato-l);color:#7e200f}
+.prow{border-top:1.5px dashed var(--line);padding:.9rem 0}
+.prow-head{display:flex;gap:.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.prow-head h3{display:flex;gap:.5rem;align-items:center;font-size:1.05rem}
+.prow-head h3 svg.i{font-size:1.7rem}
+.prow .goal{font-size:.88rem;color:var(--muted);margin:.15rem 0 .5rem}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:.35rem}
+.day{display:flex;flex-direction:column;align-items:center;gap:.2rem}
+.day small{font-weight:700;font-size:.78rem;color:var(--muted)}
+.cell{appearance:none;width:100%;aspect-ratio:1/1.05;max-width:62px;border-radius:14px;border:2px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;padding:2px;font:700 1.05rem var(--sans);color:var(--ink);position:relative;transition:background .15s,border-color .15s,transform .1s}
+.cell:hover{border-color:var(--green)}
+.cell:active{transform:scale(.95)}
+.cell .plus{font-size:1.4rem;color:#74806f;font-weight:400}
+.cell:not([data-n="0"]){background:var(--green-l);border-color:var(--green-m)}
+.cell.over{background:var(--tomato-l)!important;border-color:var(--tomato)!important}
+.cell .ico{display:flex;flex-wrap:wrap;justify-content:center;gap:1px;line-height:0}
+.cell .ico svg{width:20px;height:20px}
+.cell .cnt{position:absolute;right:3px;bottom:1px;font-size:.7rem;font-weight:700;color:var(--green-d)}
+.meter{position:relative;height:26px;background:#f1ead6;border-radius:99px;overflow:hidden;margin:.7rem 0 .2rem}
+.zone{position:absolute;top:0;bottom:0;background:rgba(127,176,105,.45)}
+.zone.soft{background:rgba(243,179,61,.45)}
+.mfill{position:absolute;top:5px;bottom:5px;left:0;border-radius:99px;background:var(--green);transition:width .35s}
+.mfill.warn{background:#b7791f}
+.mfill.over{background:var(--tomato)}
+.mlabels{display:flex;justify-content:space-between;font-size:.76rem;color:var(--muted)}
+.foot-note{font-size:.85rem;color:var(--muted);margin-top:.8rem}
+.gauges{display:grid;gap:1rem}
+.gauge-card svg.g{width:100%;max-width:300px;display:block;margin:.4rem auto 0}
+.gauge-card .read{text-align:center;font:700 1.9rem/1 var(--serif);color:var(--green)}
+.gauge-card .read small{display:block;font:400 .88rem var(--sans);color:var(--muted);margin-top:.25rem}
+details.more{margin-top:.7rem;border-top:1.5px dashed var(--line);padding-top:.4rem}
+details.more summary{cursor:pointer;font-weight:700;color:var(--green);min-height:40px;display:flex;align-items:center}
+details.more summary::marker{color:var(--tomato)}
+.flips{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;margin-top:1rem}
+.flip{appearance:none;font:inherit;text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:16px;padding:.8rem;cursor:pointer;min-height:112px;display:flex;flex-direction:column;gap:.3rem;color:var(--ink)}
+.flip[aria-expanded="true"]{background:var(--tomato);border-color:var(--tomato);color:#fff}
+.flip b{font-family:var(--serif);font-size:1.05rem}
+.flip .front-ic{font-size:1.9rem;line-height:1}
+.flip .back{display:none;font-size:.86rem;line-height:1.35}
+.flip[aria-expanded="true"] .back{display:block}
+.flip[aria-expanded="true"] .front-ic,.flip[aria-expanded="true"] .tapme{display:none}
+.tapme{font-size:.78rem;color:var(--muted)}
+.salt-spoon{display:flex;align-items:center;gap:.8rem;margin-top:.5rem}
+.salt-spoon svg{width:130px;flex:none}
+.waste{display:grid;gap:1rem}
+.callout{background:var(--tomato);color:#fff;border-radius:var(--radius);padding:1.4rem;position:relative;overflow:hidden}
+.callout .huge{font:700 clamp(3.6rem,18vw,6rem)/.95 var(--serif)}
+.callout .huge small{font-size:.32em;letter-spacing:0}
+.callout p{max-width:28rem;position:relative}
+.callout .bin{position:absolute;right:-.5rem;bottom:-.6rem;opacity:.2;width:150px;height:150px}
+.temp{position:relative;height:44px;border-radius:12px;overflow:hidden;background:#9ecbe3;margin:1rem 0 .3rem}
+.temp .danger{position:absolute;top:0;bottom:0;left:5%;width:55%;background:repeating-linear-gradient(135deg,var(--tomato) 0 10px,#d65a42 10px 20px);display:grid;place-items:center;color:#fff;font-weight:700;font-size:.82rem;text-align:center;padding:0 .3rem}
+.temp .hot{position:absolute;top:0;bottom:0;left:60%;right:0;background:#f3b33d}
+.temp-l{position:relative;height:1.2rem;font-size:.76rem;color:var(--muted)}
+.temp-l span{position:absolute;transform:translateX(-50%)}
+.tab-row{display:flex;flex-wrap:wrap;gap:.4rem;margin:.9rem 0 .6rem}
+.tab{appearance:none;border:2px solid var(--line);background:#fff;border-radius:99px;font:700 .9rem var(--sans);padding:.45rem .9rem;cursor:pointer;min-height:42px;color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.tabpanel{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:.4rem 1rem .8rem}
+.tabpanel ul{padding-left:1.1rem;margin:.3rem 0}
+.tabpanel li{margin:.3rem 0}
+.cta{background:var(--green-d);color:#fff;border-radius:28px;padding:2rem 1.3rem;text-align:center}
+.cta h2{color:#fff}
+.cta .eyebrow{color:var(--citrus)}
+.cta .when{font:700 clamp(1.4rem,5vw,2rem) var(--serif);color:var(--citrus);margin:1rem 0 .2rem}
+.cta .left{display:inline-block;background:#fff;color:var(--green-d);border-radius:99px;padding:.4rem 1rem;font-weight:700;margin:.5rem 0 1.2rem}
+.cta p{max-width:36rem;margin-inline:auto}
+.cta .btn{background:var(--citrus);border-color:var(--citrus);color:#2b1d00}
+.cta .btn:hover{background:#fff;border-color:#fff;color:var(--green-d)}
+.cta .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.cta .btn.ghost:hover{background:#fff;color:var(--green-d)}
+.cta .actions{justify-content:center}
+footer{padding:2.4rem 0 3rem;font-size:.92rem;color:var(--muted)}
+footer .disc{font-family:var(--serif);font-size:1.1rem;color:var(--ink);max-width:44rem}
+footer ul{padding-left:1.1rem}
+footer li{margin:.3rem 0}
+nav.jump{position:sticky;top:0;z-index:20;background:rgba(251,246,234,.94);backdrop-filter:blur(8px);border-bottom:1.5px solid var(--line)}
+nav.jump ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:.3rem 0;overflow-x:auto;scrollbar-width:none}
+nav.jump a{display:block;white-space:nowrap;padding:.55rem .8rem;border-radius:99px;text-decoration:none;font-weight:700;font-size:.9rem;color:var(--green-d)}
+nav.jump a:hover,nav.jump a:focus-visible{background:var(--green-l)}
+@media(min-width:720px){
+  .hero-grid{grid-template-columns:1.05fr .95fr}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .recs{grid-template-columns:repeat(2,1fr)}
+  .g-grid{grid-template-columns:repeat(2,1fr)}
+  .g-grid .wide{grid-column:1/-1}
+  .week-static{grid-template-columns:repeat(4,1fr)}
+  .wk{grid-template-columns:1fr}
+  .wk .ic{grid-row:auto}
+  .wk .d{grid-column:1}
+  .gauges{grid-template-columns:repeat(3,1fr)}
+  .waste{grid-template-columns:1fr 1fr}
+  .flips{grid-template-columns:repeat(3,1fr)}
+  footer ul{columns:2}
+  .cell{max-width:70px}
+}
+@media(min-width:960px){
+  .recs{grid-template-columns:repeat(6,1fr)}
+  .recs details.rec{grid-column:span 2}
+  .recs details.rec:nth-child(4){grid-column:2/span 2}
+  .recs details.rec:nth-child(5){grid-column:4/span 2}
+  .flips{grid-template-columns:repeat(6,1fr)}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:.001ms!important;animation-duration:.001ms!important;scroll-behavior:auto!important}
+}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.bob{animation:bob 4s ease-in-out infinite}
+.bob.d2{animation-delay:-1.3s}.bob.d3{animation-delay:-2.6s}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-tomato" viewBox="0 0 64 64"><circle cx="32" cy="36" r="24" fill="#d8432a"/><ellipse cx="24" cy="28" rx="6" ry="4" fill="#fff" opacity=".25" transform="rotate(-30 24 28)"/><path d="M32 14c-2-6-8-8-12-6 4 0 7 2 8 6-5-2-10 0-12 4 6-2 10-1 12 2 2-3 6-4 12-2-2-4-5-6-8-4 1-4 4-6 8-6-4-2-10 0-8 6z" fill="#2f7a46"/></symbol>
+    <symbol id="i-carrot" viewBox="0 0 64 64"><path d="M40 20c6 4 8 8 4 14L20 58c-3 3-6 1-6-3L18 28c2-8 12-12 22-8z" fill="#ee8a1d"/><path d="M26 32l6 2M24 42l7 2M32 26l5 3" stroke="#c76a0a" stroke-width="2" stroke-linecap="round"/><path d="M42 20c0-6 4-12 10-14 0 6-2 10-6 14zM42 20c-4-5-10-6-16-4 4 4 9 6 14 6zM44 22c5-1 10 1 14 6-6 1-11-1-14-6z" fill="#3c8a4d"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 64 64"><path d="M10 54C6 28 24 8 56 8c0 32-18 50-40 46" fill="#4f9a56"/><path d="M10 54C22 36 34 24 50 14" stroke="#2f6e3a" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M24 40l10 2M30 32l10 1M20 46l4-6" stroke="#2f6e3a" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 64 64"><path d="M32 18c-8-6-22-2-22 14 0 14 10 26 18 26 2 0 3-1 4-1s2 1 4 1c8 0 18-12 18-26 0-16-14-20-22-14z" fill="#d33f2e"/><ellipse cx="22" cy="30" rx="4" ry="7" fill="#fff" opacity=".25"/><path d="M32 18c0-6 2-10 6-12" stroke="#5b3a1d" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M36 14c4-6 10-6 14-4-2 5-8 7-14 4z" fill="#3c8a4d"/></symbol>
+    <symbol id="i-orange" viewBox="0 0 64 64"><circle cx="32" cy="34" r="25" fill="#f39a1e"/><circle cx="32" cy="34" r="19" fill="#ffc15a"/><g stroke="#f39a1e" stroke-width="2" stroke-linecap="round"><path d="M32 15v38M13 34h38M18.5 20.5l27 27M45.5 20.5l-27 27"/></g><path d="M32 9c4-3 8-3 12-1-3 4-8 5-12 1z" fill="#3c8a4d"/></symbol>
+    <symbol id="i-broccoli" viewBox="0 0 64 64"><path d="M26 36h12l2 22H24z" fill="#6aa84f"/><circle cx="20" cy="30" r="12" fill="#2f7a46"/><circle cx="44" cy="30" r="12" fill="#2f7a46"/><circle cx="32" cy="20" r="14" fill="#3c8a4d"/><circle cx="26" cy="18" r="3" fill="#5fae6d"/><circle cx="38" cy="22" r="3" fill="#5fae6d"/><circle cx="18" cy="28" r="2.5" fill="#5fae6d"/></symbol>
+    <symbol id="i-fish" viewBox="0 0 64 64"><path d="M6 32c10-16 28-18 40-6l12-10v32L46 38C34 50 16 48 6 32z" fill="#4a90b8"/><path d="M12 32c8-10 22-12 32-4-4 10-20 14-32 4z" fill="#8cc5e0" opacity=".7"/><path d="M26 22c3 6 3 14 0 20M34 21c3 6 3 16 0 22" stroke="#2e6d91" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="14" cy="30" r="2.4" fill="#16324a"/></symbol>
+    <symbol id="i-steak" viewBox="0 0 64 64"><path d="M10 34C6 20 20 8 36 10c14 2 24 10 22 24-2 14-14 22-28 20C20 52 12 46 10 34z" fill="#b2402f"/><path d="M13 33C10 22 22 13 35 14c12 2 20 8 18 20-2 11-12 17-23 15-8-1-15-6-17-16z" fill="#d1604a"/><path d="M22 28c4-4 8-2 10 2s6 4 10 0M24 40c4-2 8 0 12-2" stroke="#f7d9cf" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="44" cy="24" r="5" fill="#f7ead2"/><circle cx="44" cy="24" r="2.5" fill="#e0c9a0"/></symbol>
+    <symbol id="i-egg" viewBox="0 0 64 64"><path d="M32 8c-8 0-22 6-22 20 0 6 2 8 2 14 0 8 8 14 20 14s20-6 20-16c0-6 4-8 4-14C56 12 40 8 32 8z" fill="#fff" stroke="#e2d7bd" stroke-width="2"/><circle cx="32" cy="32" r="12" fill="#f5a623"/><ellipse cx="28" cy="28" rx="4" ry="3" fill="#fff" opacity=".45"/></symbol>
+    <symbol id="i-wine" viewBox="0 0 64 64"><path d="M18 6h28c2 18-2 30-14 32C20 36 16 24 18 6z" fill="#fff" stroke="#6b7a70" stroke-width="2.5"/><path d="M19 17h26c0 12-4 19-13 20-9-1-13-8-13-20z" fill="#e8c14a"/><path d="M32 38v16M22 56h20" stroke="#6b7a70" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-nut" viewBox="0 0 64 64"><path d="M32 6c14 6 22 20 18 36-3 10-10 16-18 16S17 52 14 42C10 26 18 12 32 6z" fill="#c68b4e"/><path d="M32 6c-4 10-4 30 0 52" stroke="#9c6630" stroke-width="2" fill="none"/><ellipse cx="24" cy="26" rx="4" ry="9" fill="#e2b27a" opacity=".6"/></symbol>
+    <symbol id="i-glass" viewBox="0 0 64 64"><path d="M14 8h36l-5 48H19z" fill="#e8f4fa" stroke="#6b7a70" stroke-width="2.5" stroke-linejoin="round"/><path d="M16.5 26h31l-3 30H19.5z" fill="#6ab7e0"/></symbol>
+    <symbol id="i-wheat" viewBox="0 0 64 64"><path d="M32 60V20" stroke="#a97a1a" stroke-width="3" stroke-linecap="round"/><g fill="#e2b13c"><ellipse cx="32" cy="12" rx="4" ry="8"/><ellipse cx="24" cy="24" rx="4" ry="8" transform="rotate(-35 24 24)"/><ellipse cx="40" cy="24" rx="4" ry="8" transform="rotate(35 40 24)"/><ellipse cx="23" cy="38" rx="4" ry="8" transform="rotate(-35 23 38)"/><ellipse cx="41" cy="38" rx="4" ry="8" transform="rotate(35 41 38)"/></g></symbol>
+    <symbol id="i-jar" viewBox="0 0 64 64"><rect x="16" y="8" width="32" height="8" rx="3" fill="#8a6a3d"/><path d="M18 16h28c4 6 4 10 4 14v20c0 5-3 8-8 8H22c-5 0-8-3-8-8V30c0-4 0-8 4-14z" fill="#fdf0d0" stroke="#c9b27a" stroke-width="2"/><path d="M16 38h32v12c0 4-3 6-6 6H22c-3 0-6-2-6-6z" fill="#e2a23c"/></symbol>
+    <symbol id="i-bin" viewBox="0 0 64 64"><path d="M14 18h36l-4 40H18z" fill="#fff"/><rect x="10" y="10" width="44" height="8" rx="3" fill="#fff"/><path d="M26 6h12v4H26z" fill="#fff"/><path d="M24 26v26M32 26v26M40 26v26" stroke="#c23b22" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 16 16"><path d="M3 6l5 5 5-5" fill="none" stroke="#143d25" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-soda" viewBox="0 0 64 64"><path d="M20 14h24l-3 42H23z" fill="#c23b22"/><path d="M20 14h24l-.6 8H20.6z" fill="#fff"/><path d="M36 14l6-10" stroke="#143d25" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="38" r="7" fill="#fff" opacity=".85"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 64 64"><path d="M14 8h36l-3 6 3 6-3 6 3 6-3 6 3 6-3 6H14l3-6-3-6 3-6-3-6 3-6-3-6z" fill="#f3b33d"/><circle cx="32" cy="32" r="9" fill="#c23b22"/><path d="M28 32h8" stroke="#fff" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-cake" viewBox="0 0 64 64"><path d="M10 34h44v20H10z" fill="#e8b88a"/><path d="M10 34c4 6 8-2 12 4s8-4 12 2 8-4 12 2 6-2 8 0V28H10z" fill="#fff"/><rect x="28" y="12" width="8" height="16" rx="2" fill="#c23b22"/><path d="M32 6c3 3 3 5 0 6-3-1-3-3 0-6z" fill="#f3b33d"/></symbol>
+    <symbol id="i-ham" viewBox="0 0 64 64"><ellipse cx="32" cy="34" rx="26" ry="20" fill="#e98f8f"/><ellipse cx="32" cy="34" rx="20" ry="14" fill="#f3b3b3"/><path d="M18 30c4-4 8 0 12-4M34 40c4-2 8 2 12-2" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="bar"><div class="wrap">
+  <span><strong>DRAFT</strong> for public consultation. Not final yet.</span>
+  <span>Comments close <b>5pm AEDT, Thu 18 Feb 2027</b> · <a href="#have-your-say">How to have your say</a></span>
+</div></div>
+
+<nav class="jump" aria-label="On this page"><div class="wrap"><ul>
+  <li><a href="#five">The five</a></li>
+  <li><a href="#daily">Daily amounts</a></li>
+  <li><a href="#week">Your week</a></li>
+  <li><a href="#limits">Limits</a></li>
+  <li><a href="#safe-waste">Safety &amp; waste</a></li>
+  <li><a href="#have-your-say">Have your say</a></li>
+</ul></div></nav>
+
+<header class="hero"><div class="wrap hero-grid">
+  <div>
+    <p class="draft-badge"><svg class="i" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="#3a2800"/><path d="M8 4v5M8 11v1" stroke="#f3b33d" stroke-width="2" stroke-linecap="round"/></svg> 2026 draft · NHMRC · open for comment</p>
+    <h1 style="margin-top:.9rem">Eat well, <em style="color:var(--tomato)">simply.</em></h1>
+    <p class="lead">The 2026 draft Australian Dietary Guidelines in one page. In short: <b>mostly plants, some fish, little of the rest</b>, the right amount, and keep moving.</p>
+    <ul class="stats" aria-label="Headline numbers">
+      <li><b>5</b><span>draft recommendations</span></li>
+      <li><b>500 g+</b><span>veg and fruit, every day</span></li>
+      <li><b>2–3</b><span>fish serves a week</span></li>
+      <li><b>10</b><span>standard drinks a week, at most</span></li>
+    </ul>
+    <div class="actions">
+      <a class="btn" href="#five">Start with the five</a>
+      <a class="btn ghost" href="#week">Plan your week</a>
+      <button class="btn ghost" id="share" type="button">Share this page</button>
+    </div>
+    <p id="share-msg" class="sr" role="status"></p>
+  </div>
+  <svg class="stall" viewBox="0 0 440 360" role="img" aria-label="Illustration of a market table with tomatoes, broccoli, carrots, fruit, a fish, an egg, nuts and a glass of water">
+    <ellipse cx="220" cy="332" rx="205" ry="20" fill="#e6dcc3"/>
+    <rect x="30" y="236" width="380" height="94" rx="14" fill="#8a5a2b"/>
+    <rect x="30" y="236" width="380" height="16" rx="8" fill="#a8723a"/>
+    <path d="M30 40h380l-22 52H52z" fill="#c23b22"/>
+    <g fill="#fffdf7"><path d="M52 92l22-52h24l-12 52zM142 92l12-52h24l2 52zM230 92l-2-52h24l12 52zM318 92l-12-52h24l22 52z"/></g>
+    <rect x="52" y="92" width="336" height="8" fill="#1f5a37"/>
+    <rect x="62" y="100" width="6" height="140" fill="#6b4520"/><rect x="372" y="100" width="6" height="140" fill="#6b4520"/>
+    <g class="bob"><use href="#i-tomato" x="50" y="154" width="84" height="84"/></g>
+    <g class="bob d2"><use href="#i-broccoli" x="128" y="150" width="80" height="80"/></g>
+    <g class="bob d3"><use href="#i-carrot" x="200" y="156" width="76" height="76"/></g>
+    <g class="bob"><use href="#i-orange" x="268" y="160" width="70" height="70"/></g>
+    <g class="bob d2"><use href="#i-apple" x="326" y="158" width="68" height="68"/></g>
+    <g class="bob d3"><use href="#i-fish" x="52" y="258" width="86" height="60"/></g>
+    <g class="bob"><use href="#i-egg" x="146" y="258" width="56" height="56"/></g>
+    <g class="bob d2"><use href="#i-nut" x="208" y="262" width="48" height="48"/></g>
+    <g class="bob d3"><use href="#i-jar" x="264" y="256" width="56" height="56"/></g>
+    <g class="bob"><use href="#i-glass" x="330" y="258" width="52" height="52"/></g>
+    <use href="#i-leaf" x="2" y="206" width="52" height="52"/>
+    <use href="#i-wheat" x="388" y="190" width="48" height="60"/>
+  </svg>
+</div></header>
+<main id="main">
+
+<section id="five" aria-labelledby="five-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">The big picture</p>
+      <h2 id="five-h">Five draft recommendations</h2>
+      <p>These are the headline ideas for the general population. Tap a card to open the detail.</p>
+    </div>
+    <div class="recs">
+      <details class="rec">
+        <summary>
+          <span class="num" aria-hidden="true">1</span>
+          <span><h3>Enjoy a variety of nutritious foods</h3><span class="sub">to build a healthy dietary pattern</span></span>
+          <span class="chev" aria-hidden="true"><svg><use href="#i-chev"/></svg></span>
+        </summary>
+        <div class="body">
+          <ul>
+            <li><b>Plenty of:</b> vegetables, legumes/beans, fruits, nuts, seeds and whole grains.</li>
+            <li><b>Moderate amounts of:</b> dairy milk, cheese, yoghurt, eggs, fish and lean poultry/chicken.</li>
+            <li><b>Small amounts of:</b> lean red meat.</li>
+            <li>If you don’t eat foods from animals, choose a variety of protein-rich plant foods such as legumes, nuts and seeds.</li>
+            <li>Drink plenty of water. Use small amounts of plant fats or oils (olive, canola or sunflower oil, for example).</li>
+          </ul>
+          <p class="tip">The draft says eating this way will also make your diet more sustainable.</p>
+        </div>
+      </details>
+      <details class="rec">
+        <summary>
+          <span class="num" aria-hidden="true">2</span>
+          <span><h3>Choose little, if any, of the rest</h3><span class="sub">foods and drinks that aren’t part of a healthy pattern</span></span>
+          <span class="chev" aria-hidden="true"><svg><use href="#i-chev"/></svg></span>
+        </summary>
+        <div class="body">
+          <ul>
+            <li>Little, if any, foods and drinks high in saturated fat, sugar and salt: cakes, biscuits, fried food, sweet or salty snacks, confectionery and takeaway.</li>
+            <li>Little, if any, processed meat.</li>
+            <li>Little, if any, sugary drinks: soft drink, cordial, energy drinks or fruit juice.</li>
+            <li>If you choose to drink alcohol, limit how much: <b>no more than 10 standard drinks a week and 4 on any one day</b>. People under 18, or who are pregnant or breastfeeding, should not drink alcohol.</li>
+          </ul>
+          <p class="tip">The draft says this advice will save you money and reduce your diet’s environmental impact. <a href="#limits">See the limits</a>.</p>
+        </div>
+      </details>
+      <details class="rec">
+        <summary>
+          <span class="num" aria-hidden="true">3</span>
+          <span><h3>Eat the right amount and stay active</h3><span class="sub">to reach and maintain a healthy weight</span></span>
+          <span class="chev" aria-hidden="true"><svg><use href="#i-chev"/></svg></span>
+        </summary>
+        <div class="body">
+          <ul>
+            <li>Choose the right amount of nutritious food and drinks for you, and be physically active.</li>
+            <li>An average adult needs about <b>8,700 kilojoules (2,000 calories)</b> a day. Your own needs depend on gender, age, weight and activity.</li>
+            <li>The draft points people to the Eat for Health energy and serve calculators to estimate their individual needs.</li>
+          </ul>
+          <p class="tip">Eating or drinking only as much as you need also reduces your diet’s environmental impact.</p>
+        </div>
+      </details>
+      <details class="rec">
+        <summary>
+          <span class="num" aria-hidden="true">4</span>
+          <span><h3>Support breastfeeding</h3><span class="sub">encourage, support and promote it</span></span>
+          <span class="chev" aria-hidden="true"><svg><use href="#i-chev"/></svg></span>
+        </summary>
+        <div class="body">
+          <ul>
+            <li>Any amount of breastfeeding is beneficial, and the longer it continues the more benefits it has.</li>
+            <li>Family, health workers, workplaces and communities all have a role to play.</li>
+            <li>A decision not to breastfeed should be respected. If an infant isn’t fully breastfed, infant formula is the alternative until 12 months old.</li>
+            <li>There’s no safe level of alcohol while breastfeeding.</li>
+          </ul>
+        </div>
+      </details>
+      <details class="rec">
+        <summary>
+          <span class="num" aria-hidden="true">5</span>
+          <span><h3>Prepare and store food safely, waste less</h3><span class="sub">and minimise food waste</span></span>
+          <span class="chev" aria-hidden="true"><svg><use href="#i-chev"/></svg></span>
+        </summary>
+        <div class="body">
+          <ul>
+            <li>Safe handling stops germs spreading or multiplying in food.</li>
+            <li>The average household wastes <b>2–4 kg of food a week</b>, costing about <b>$40 a week</b>. Most of it could have been eaten.</li>
+            <li>Plan meals, buy only what you need, store food correctly.</li>
+          </ul>
+          <p class="tip"><a href="#safe-waste">Jump to food safety and waste</a></p>
+        </div>
+      </details>
+    </div>
+    <p class="note-older">There is also complementary draft guidance for older adults (65 and over, or 50 and over for Aboriginal and Torres Strait Islander peoples). The five recommendations are the same in substance, with extra emphasis on protein for healthy ageing and on being as physically active as you are able.</p>
+  </div>
+</section>
+
+<section id="daily" class="glance" aria-labelledby="daily-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">At a glance</p>
+      <h2 id="daily-h">What an adult’s day looks like</h2>
+      <p>The amounts the draft states for adults, drawn to scale. Tap or press the pieces for the detail.</p>
+    </div>
+    <div class="g-grid">
+      <div class="card g-card">
+        <h3><svg class="i" style="font-size:1.6rem"><use href="#i-tomato"/></svg> Veg and fruit</h3>
+        <div class="big">500 g+ <small>a day</small></div>
+        <div class="bowl-wrap">
+          <svg viewBox="0 0 200 200" role="group" aria-label="A ring of seven serves: five of vegetables and two of fruit">
+            <g id="bowl"></g>
+            <circle cx="100" cy="100" r="40" fill="#fffdf7"/>
+            <text x="100" y="98" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="30" fill="#143d25">5 + 2</text>
+            <text x="100" y="118" text-anchor="middle" font-size="12" fill="#4d5b50">serves</text>
+          </svg>
+          <ul class="legend">
+            <li><span class="dot" style="background:#2f7a46"></span> <b>5 serves</b> vegetables</li>
+            <li><span class="dot" style="background:#f39a1e"></span> <b>2 serves</b> fruit</li>
+          </ul>
+        </div>
+        <p id="bowl-detail" class="scale-note" aria-live="polite">Eating 5 serves of vegetables and 2 serves of fruit each day will reach 500 g. Tap a slice.</p>
+      </div>
+
+      <div class="card g-card">
+        <h3><svg class="i" style="font-size:1.6rem"><use href="#i-nut"/></svg> Nuts and seeds</h3>
+        <div class="big">20–30 g <small>a day</small></div>
+        <div class="handful" aria-hidden="true" id="handful"></div>
+        <p class="scale-note">About a handful, preferably unsalted. Each icon is roughly 5 g; the paler ones are the extra 10 g up to 30 g.</p>
+        <details class="more"><summary>Why it matters</summary>
+          <p>Nuts and seeds are important protein sources for people who eat plant-based diets, and part of eating plenty of whole plant foods.</p>
+        </details>
+      </div>
+
+      <div class="card g-card wide">
+        <h3>In grams, to scale</h3>
+        <p class="scale-note" style="margin-top:0">Every bar uses the same scale (full width = 500 g), so you can see how the amounts compare.</p>
+        <div class="bars" id="bars"></div>
+        <p class="scale-note">Fibre: the Nutrient Reference Values in the draft give at least 38 g a day for men and at least 28 g for women (30 g if breastfeeding). Salt is a ceiling, not a target. Serves are cooked weights.</p>
+      </div>
+
+      <div class="card g-card">
+        <h3><svg class="i" style="font-size:1.6rem"><use href="#i-glass"/></svg> Water</h3>
+        <div class="big">2.1–2.6 L <small>a day</small></div>
+        <p class="scale-note" style="margin-top:.2rem">About 8–10 cups of 250 mL, mostly as plain water. Tap a glass each time you drink one.</p>
+        <div class="cups" id="cups"></div>
+        <p class="cups-status" id="cups-status" aria-live="polite">0 of 10 cups</p>
+      </div>
+
+      <div class="card g-card">
+        <h3>Tea and coffee</h3>
+        <div class="big">1–4 cups <small>a day</small></div>
+        <p>Moderate amounts of tea or coffee may be part of a healthy diet. Unsweetened is best, and they count towards your water too.</p>
+        <details class="more"><summary>The fine print</summary>
+          <p>Unfiltered coffee, such as boiled or plunger coffee, may increase the ‘bad’ type of cholesterol (LDL). Young children should not drink tea or coffee.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="week" aria-labelledby="week-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">The weekly view</p>
+      <h2 id="week-h">Some numbers belong to the whole week</h2>
+      <p>Fish, red meat, eggs and alcohol are weekly amounts, not daily ones. Here’s the picture, then try it yourself below.</p>
+    </div>
+
+    <div class="card">
+      <div class="week-static" role="list" aria-label="Weekly guidance summary">
+        <div class="wk" role="listitem"><svg class="i ic" style="font-size:2.6rem"><use href="#i-fish"/></svg><b>2–3 serves</b><span class="t">Fish a week</span><span class="d">One serve is 100 g cooked fillet, or a small can (about 95 g). Oily fish preferred.</span></div>
+        <div class="wk" role="listitem"><svg class="i ic" style="font-size:2.6rem"><use href="#i-steak"/></svg><b>350–500 g max</b><span class="t">Cooked lean red meat a week</span><span class="d">One serve is 65 g cooked: beef, lamb, veal, pork, kangaroo, venison or goat.</span></div>
+        <div class="wk" role="listitem"><svg class="i ic" style="font-size:2.6rem"><use href="#i-egg"/></svg><b>Up to 7</b><span class="t">Eggs a week</span><span class="d">That’s up to 1 egg a day.</span></div>
+        <div class="wk" role="listitem"><svg class="i ic" style="font-size:2.6rem"><use href="#i-wine"/></svg><b>10 max</b><span class="t">Standard drinks a week, if you drink</span><span class="d">And no more than 4 on any one day. Under 18, pregnant or breastfeeding: none.</span></div>
+      </div>
+    </div>
+
+    <div class="card planner" id="planner" style="margin-top:1.2rem">
+      <div class="planner-head">
+        <div>
+          <h3 style="font-size:1.5rem">Plan your week</h3>
+          <p style="margin:.2rem 0 0;color:var(--muted)">Tap a day to add one. Keep tapping to go up; it wraps back to zero. It starts with an example week.</p>
+        </div>
+        <div class="mini-actions">
+          <button class="btn ghost sm" type="button" id="reset-example">Example week</button>
+          <button class="btn ghost sm" type="button" id="clear-week">Clear</button>
+        </div>
+      </div>
+      <div id="verdict" class="verdict" role="status" aria-live="polite"></div>
+      <div id="rows"></div>
+      <p class="foot-note">A simple illustration of the draft’s weekly numbers, not a diet plan. Nothing is saved or sent anywhere. Drinks are standard drinks (10 g of alcohol). There’s no target to reach, and none is fine.</p>
+    </div>
+    <noscript><p class="card">The week planner needs JavaScript. The weekly guidance above is the full summary.</p></noscript>
+  </div>
+</section>
+
+<section id="limits" class="glance" aria-labelledby="limits-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Limits</p>
+      <h2 id="limits-h">Fat, sugar and salt: where the line is</h2>
+      <p>Fat and sugar limits are shares of your daily kilojoules (energy). Salt is a weight. Green means under the limit.</p>
+    </div>
+    <div class="gauges">
+      <div class="card gauge-card">
+        <h3>Saturated fat</h3>
+        <svg class="g" viewBox="0 -10 200 134" role="img" aria-label="Gauge: saturated fat should be no more than 10 per cent of energy" data-g="satfat"></svg>
+        <div class="read">≤ 10%<small>of daily kilojoules</small></div>
+        <details class="more"><summary>More detail</summary>
+          <p>Prefer plant oils such as olive or canola over butter and coconut oil. Total fat: 30% or less of daily kilojoules for adults.</p>
+          <p>On about 8,700 kJ a day, 10% is about 870 kJ.</p>
+        </details>
+      </div>
+      <div class="card gauge-card">
+        <h3>Sugar (free and added)</h3>
+        <svg class="g" viewBox="0 -10 200 134" role="img" aria-label="Gauge: sugar should be less than 10 per cent of energy, and lowering to 5 per cent may have further benefits" data-g="sugar"></svg>
+        <div class="read">&lt; 10%<small>of daily kilojoules · 5% may be better</small></div>
+        <details class="more"><summary>More detail</summary>
+          <p>Lowering sugar to 5% of your daily kilojoules may have further health benefits. Sugary drinks are the main source of sugar in the Australian diet.</p>
+          <p>On about 8,700 kJ a day, 10% is about 870 kJ and 5% is about 435 kJ.</p>
+        </details>
+      </div>
+      <div class="card gauge-card">
+        <h3>Salt</h3>
+        <div class="salt-spoon">
+          <svg viewBox="0 0 130 70" role="img" aria-label="A teaspoon of salt">
+            <ellipse cx="38" cy="38" rx="32" ry="18" fill="#fff" stroke="#6b7a70" stroke-width="3"/>
+            <path d="M12 36c8-14 36-14 52 0z" fill="#f4f4f1" stroke="#cfd3cc" stroke-width="2"/>
+            <circle cx="30" cy="30" r="1.6" fill="#b8bdb4"/><circle cx="42" cy="28" r="1.6" fill="#b8bdb4"/><circle cx="50" cy="33" r="1.6" fill="#b8bdb4"/><circle cx="36" cy="34" r="1.6" fill="#b8bdb4"/>
+            <path d="M70 38h54" stroke="#6b7a70" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+          <div class="read" style="text-align:left">&lt; 1 teaspoon<small>a day: 5 g of salt</small></div>
+        </div>
+        <div class="track" style="margin-top:1rem" role="img" aria-label="Salt ceiling: 5 grams a day"><div class="fill" style="width:100%;background:#2f7a46"><span style="padding-right:.7rem">limit: 5 g salt = 2,000 mg sodium</span></div></div>
+        <details class="more"><summary>More detail</summary>
+          <p>The Nutrient Reference Values recommend less than 2,000 mg of sodium a day for adults. Most salt comes from processed foods and meals bought outside the home. Not adding salt at the table helps too.</p>
+        </details>
+      </div>
+    </div>
+
+    <div style="margin-top:2rem">
+      <h3 style="font-size:1.5rem">Choose little, if any</h3>
+      <p class="scale-note" style="margin-top:.2rem">Tap a tile to flip it.</p>
+      <div class="flips">
+        <button class="flip" type="button" aria-expanded="false"><svg class="i front-ic"><use href="#i-bag"/></svg><b>Ultra-processed foods</b><span class="tapme">Tap for detail</span><span class="back">Eat and drink less of them, especially those high in energy and in saturated fat, sugar or salt. Often ready-to-eat, with little or no whole food and additives not generally used in home cooking.</span></button>
+        <button class="flip" type="button" aria-expanded="false"><svg class="i front-ic"><use href="#i-soda"/></svg><b>Sugary drinks</b><span class="tapme">Tap for detail</span><span class="back">Soft drink, cordial, fruit drinks, vitamin waters, flavoured milk, energy and sports drinks, and sweetened iced coffees or teas.</span></button>
+        <button class="flip" type="button" aria-expanded="false"><svg class="i front-ic"><use href="#i-orange"/></svg><b>Fruit juice</b><span class="tapme">Tap for detail</span><span class="back">Not recommended: it doesn’t give the same benefits as eating fruit, and too much can damage teeth.</span></button>
+        <button class="flip" type="button" aria-expanded="false"><svg class="i front-ic"><use href="#i-ham"/></svg><b>Processed meat</b><span class="tapme">Tap for detail</span><span class="back">Ham, salami, sausages, bacon, chicken loaf, corned beef and smoked salmon. Swap for plant foods, or fresh cooked fish or chicken.</span></button>
+        <button class="flip" type="button" aria-expanded="false"><svg class="i front-ic"><use href="#i-cake"/></svg><b>Cakes, biscuits, takeaway</b><span class="tapme">Tap for detail</span><span class="back">Foods high in saturated fat, sugar and salt: cakes, biscuits, fried food, sweet or salty snacks, confectionery and takeaway.</span></button>
+        <button class="flip" type="button" aria-expanded="false"><svg class="i front-ic"><use href="#i-wine"/></svg><b>Alcohol</b><span class="tapme">Tap for detail</span><span class="back">If you drink: no more than 10 standard drinks a week and 4 on any one day. A standard drink has 10 g of alcohol and at least 290 kJ. None under 18, or if pregnant or breastfeeding.</span></button>
+      </div>
+      <p class="scale-note">Also: consume little, if any, non-sugar sweeteners. The draft says almost a third of the greenhouse gases in the average Australian’s diet can be traced to the foods in recommendation 2.</p>
+    </div>
+  </div>
+</section>
+
+<section id="safe-waste" aria-labelledby="sw-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Recommendation 5</p>
+      <h2 id="sw-h">Food safety, and the bin</h2>
+      <p>Keeping food safe also helps you waste less of it.</p>
+    </div>
+    <div class="waste">
+      <div class="callout">
+        <svg class="bin" aria-hidden="true"><use href="#i-bin"/></svg>
+        <p style="margin:0;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem">The average household wastes</p>
+        <div class="huge">$40 <small>every week</small></div>
+        <p style="font-size:1.1rem;font-weight:700;margin:.4rem 0">That’s 2–4 kg of food a week.</p>
+        <p>Some waste is unavoidable (peel, bones, egg shells), but most is food that could have been eaten: bread, vegetables, fruit, herbs, meat and leftovers.</p>
+      </div>
+      <div class="card">
+        <h3>Cut your waste</h3>
+        <ul style="padding-left:1.1rem">
+          <li>Only buy what you need and can store. Check your fridge, freezer and pantry first.</li>
+          <li>Plan your meals and make a shopping list.</li>
+          <li>Label leftovers with the date bought or cooked.</li>
+          <li>Compost spoiled produce, or use your green waste bin, if you can.</li>
+        </ul>
+        <details class="more"><summary>Use-by or best-before?</summary>
+          <p><b>Use-by:</b> how long a food should stay safe if kept sealed and stored properly. Don’t eat it after.</p>
+          <p><b>Best-before:</b> how long a food keeps before it loses quality. Usually safe for a while after, but check for mould, slime, curdling or an off smell. If unsure, throw it out.</p>
+        </details>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:1rem">
+      <h3>The temperature danger zone</h3>
+      <p class="scale-note" style="margin-top:.2rem">Germs multiply quickly between 5°C and 60°C. Drawn on a 0–100°C scale.</p>
+      <div class="temp" role="img" aria-label="Temperature scale from 0 to 100 degrees. The danger zone runs from 5 to 60 degrees.">
+        <div class="danger">Danger zone 5–60°C</div><div class="hot"></div>
+      </div>
+      <div class="temp-l" aria-hidden="true"><span style="left:5%">5°</span><span style="left:60%">60°</span><span style="left:75%">75° cook</span><span style="left:96%">100°</span></div>
+      <div class="tab-row" role="tablist" aria-label="Food safety tips">
+        <button class="tab" role="tab" id="tab-store" aria-selected="true" aria-controls="panel-store" type="button">Store</button>
+        <button class="tab" role="tab" id="tab-prepare" aria-selected="false" aria-controls="panel-prepare" tabindex="-1" type="button">Prepare</button>
+        <button class="tab" role="tab" id="tab-select" aria-selected="false" aria-controls="panel-select" tabindex="-1" type="button">Select</button>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="panel-store" aria-labelledby="tab-store">
+        <ul>
+          <li>Keep perishable food in the fridge at <b>5°C or colder</b>.</li>
+          <li>Left out at room temperature: under 2 hours, pop it in the fridge; 2–4 hours, eat it straight away; over 4 hours, throw it away.</li>
+          <li>Store raw foods in sealed containers, below cooked or ready-to-eat foods.</li>
+          <li>Don’t wash eggs, but do keep them in the fridge.</li>
+          <li>Use an insulated bag for trips home longer than 30 minutes.</li>
+        </ul>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="panel-prepare" aria-labelledby="tab-prepare" hidden>
+        <ul>
+          <li>Wash your hands with soap and warm water before touching food, and dry them well.</li>
+          <li>Cook most foods to at least <b>75°C</b> in the centre, especially meat, chicken and fish.</li>
+          <li>Don’t wash raw meat, chicken or fish: it spreads germs around your kitchen.</li>
+          <li>Use separate boards and knives for raw and cooked meats.</li>
+          <li>Wash fruit, salads and vegetables with cold water. Thaw frozen chicken in the fridge or the microwave.</li>
+        </ul>
+      </div>
+      <div class="tabpanel" role="tabpanel" id="panel-select" aria-labelledby="tab-select" hidden>
+        <ul>
+          <li>Check use-by and best-before dates, especially on raw meat, chicken, eggs, milk, cheese and yoghurt.</li>
+          <li>Buy pasteurised milk.</li>
+          <li>Avoid food that looks spoiled or comes in damaged packaging.</li>
+          <li>Don’t eat food that has been recalled.</li>
+          <li>Buy from reputable businesses that are clean and tidy.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="have-your-say" aria-labelledby="cta-h" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="cta">
+      <p class="eyebrow">This is a draft. Your view counts.</p>
+      <h2 id="cta-h">Have your say</h2>
+      <p>NHMRC will consider every submission, then publish the final guidelines in 2027. Until then, these recommendations are proposed, not final.</p>
+      <p class="when">5:00 pm AEDT, Thursday 18 February 2027</p>
+      <p class="left" id="days-left">Consultation closes 18 February 2027</p>
+      <div class="actions">
+        <a class="btn" href="https://consultations.nhmrc.gov.au/public-health/australian-dietary-guidelines-public-consultation/" rel="noopener">Open the consultation hub</a>
+        <a class="btn ghost" href="https://www.nhmrc.gov.au/health-advice/nutrition/australian-dietary-guidelines-review/public-consultation" rel="noopener">NHMRC consultation page</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="disc">Based on the NHMRC 2026 draft Australian Dietary Guidelines, released for public consultation. Not medical advice.</p>
+    <p>This is an unofficial explainer and isn’t affiliated with or endorsed by NHMRC. Amounts are for the general adult population and are summarised from the draft. For personal advice, talk to a doctor or an accredited practising dietitian. All illustrations on this page are original drawings.</p>
+    <h2 style="font-size:1.1rem;margin-top:1.2rem">Sources</h2>
+    <ul>
+      <li><a href="https://www.nhmrc.gov.au/health-advice/nutrition/australian-dietary-guidelines-review/public-consultation" rel="noopener">NHMRC: public consultation page</a></li>
+      <li><a href="https://consultations.nhmrc.gov.au/public-health/australian-dietary-guidelines-public-consultation/" rel="noopener">NHMRC consultation hub (submissions)</a></li>
+      <li><a href="https://www.nhmrc.gov.au/sites/default/files/documents/attachments/resources/Guideline%20recommendations%20%28general%20population%20and%20older%20adults%29.pdf" rel="noopener">Draft recommendations, general population and older adults (PDF)</a></li>
+      <li><a href="https://www.nhmrc.gov.au/sites/default/files/documents/attachments/resources/Guideline%20summary%20general%20population%20%28consumer%29.pdf" rel="noopener">Draft consumer summary, general population (PDF)</a></li>
+      <li><a href="https://www.nhmrc.gov.au/sites/default/files/documents/attachments/resources/Guideline%20summary%20general%20population%20%28health%20professional%29.pdf" rel="noopener">Draft health-professional summary (PDF)</a></li>
+      <li><a href="https://www.nhmrc.gov.au/about-us/news-centre/revised-australian-dietary-guidelines-public-consultation-now-open" rel="noopener">NHMRC news, 3 December 2026</a></li>
+      <li><a href="https://www.nhmrc.gov.au/health-advice/alcohol" rel="noopener">Alcohol guidelines, as cited by the draft</a></li>
+    </ul>
+  </div>
+</footer>
+<script>
+(function(){
+'use strict';
+var $=function(s){return document.querySelector(s)};
+var NS='http://www.w3.org/2000/svg';
+function ic(id){return '<svg class="i" aria-hidden="true" focusable="false"><use href="#'+id+'"/></svg>'}
+
+/* bowl ring: 7 serves, 5 veg + 2 fruit */
+(function(){
+  var g=$('#bowl'),cx=100,cy=100,R=92,r=40,n=7,gap=.03;
+  var info=[
+    'Vegetables: 5 serves a day. With 2 serves of fruit, that reaches 500 g.',
+    'Fruit: 2 serves a day. With 5 serves of vegetables, that reaches 500 g.'
+  ];
+  function p(a,rad){return (cx+rad*Math.cos(a)).toFixed(2)+' '+(cy+rad*Math.sin(a)).toFixed(2)}
+  for(var i=0;i<n;i++){
+    var a0=-Math.PI/2+i*2*Math.PI/n+gap,a1=-Math.PI/2+(i+1)*2*Math.PI/n-gap;
+    var d='M'+p(a0,R)+' A'+R+' '+R+' 0 0 1 '+p(a1,R)+' L'+p(a1,r)+' A'+r+' '+r+' 0 0 0 '+p(a0,r)+'Z';
+    var path=document.createElementNS(NS,'path'),fruit=i>=5;
+    path.setAttribute('d',d);
+    path.setAttribute('fill',fruit?'#f39a1e':(i%2?'#2f7a46':'#3c8a4d'));
+    path.setAttribute('class','seg');
+    path.setAttribute('tabindex','0');
+    path.setAttribute('role','button');
+    path.setAttribute('aria-label',fruit?'Fruit serve '+(i-4)+' of 2':'Vegetable serve '+(i+1)+' of 5');
+    (function(f){
+      var act=function(){$('#bowl-detail').textContent=info[f?1:0]};
+      path.addEventListener('click',act);
+      path.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();act()}});
+    })(fruit);
+    g.appendChild(path);
+  }
+})();
+
+/* handful of nuts: 6 x 5 g = 30 g; 4 solid = 20 g */
+(function(){
+  var s='';
+  for(var i=0;i<6;i++){s+='<svg width="34" height="34" aria-hidden="true" style="opacity:'+(i<4?1:.45)+'"><use href="#i-nut"/></svg>'}
+  $('#handful').innerHTML=s;
+})();
+
+/* bars to scale (full width = 500 g) */
+(function(){
+  var rows=[
+    {l:'Veg and fruit',s:'at least, a day',v:500,txt:'500 g+',c:'#2f7a46'},
+    {l:'Fibre',s:'men, a day',v:38,txt:'38 g men · 28 g women',c:'#9a6410',range:1},
+    {l:'Nuts and seeds',s:'a day',v:30,txt:'20–30 g',c:'#8d5a2b',range:1},
+    {l:'Fish serve',s:'cooked',v:100,txt:'100 g',c:'#2e7ba3'},
+    {l:'Lean poultry serve',s:'cooked',v:80,txt:'80 g',c:'#a6762c'},
+    {l:'Red meat serve',s:'cooked',v:65,txt:'65 g',c:'#b2402f'},
+    {l:'Salt',s:'less than, a day',v:5,txt:'&lt; 5 g',c:'#5d6c62'}
+  ];
+  var out='';
+  rows.forEach(function(r){
+    var w=r.v/500*100,label=r.txt.replace('&lt;','less than');
+    out+='<div class="bar-row"><div class="lbl">'+r.l+'<small>'+r.s+'</small></div>'+
+      '<div class="track" role="img" aria-label="'+r.l+': '+label+' on a 500 gram scale">'+
+      '<div class="fill'+(r.range?' range':'')+'" data-w="'+w+'" style="width:0;background-color:'+r.c+'"></div>'+
+      '<span class="val" data-w="'+w+'" style="left:.4rem">'+r.txt+'</span></div></div>';
+  });
+  $('#bars').innerHTML=out;
+  function run(){
+    document.querySelectorAll('#bars .fill').forEach(function(f){f.style.width=f.dataset.w+'%'});
+    document.querySelectorAll('#bars .val').forEach(function(v){
+      var w=parseFloat(v.dataset.w);
+      if(w>60){v.style.left='auto';v.style.right='.8rem';v.style.color='#fff'}
+      else{v.style.left='calc('+w+'% + .5rem)'}
+    });
+  }
+  setTimeout(run,150);
+})();
+
+/* water cups */
+(function(){
+  var box=$('#cups'),s='';
+  for(var i=0;i<10;i++){
+    s+='<button class="cup" type="button" aria-pressed="false" aria-label="Cup '+(i+1)+' of 10, 250 millilitres">'+
+    '<svg viewBox="0 0 64 64" aria-hidden="true"><defs><clipPath id="cp'+i+'"><path d="M14 8h36l-5 48H19z"/></clipPath></defs>'+
+    '<path d="M14 8h36l-5 48H19z" fill="#f4fafd"/><g clip-path="url(#cp'+i+')"><rect class="water" x="0" y="14" width="64" height="48" fill="#6ab7e0"/></g>'+
+    '<path class="glass" d="M14 8h36l-5 48H19z" fill="none" stroke="#6b7a70" stroke-width="2.5" stroke-linejoin="round"/></svg></button>';
+  }
+  box.innerHTML=s;
+  function upd(){
+    var n=box.querySelectorAll('[aria-pressed="true"]').length,t=n+' of 10 cups';
+    if(n){t+=' · about '+(n*0.25)+' L'}
+    if(n>=8){t+=' · in the 8–10 cup range ✓'}
+    $('#cups-status').textContent=t;
+  }
+  box.addEventListener('click',function(e){
+    var b=e.target.closest('.cup');if(!b)return;
+    var idx=[].indexOf.call(box.children,b),on=b.getAttribute('aria-pressed')==='true';
+    [].forEach.call(box.children,function(c,i){
+      c.setAttribute('aria-pressed',on?(i<idx?'true':'false'):(i<=idx?'true':'false'));
+    });
+    upd();
+  });
+})();
+
+/* week planner */
+(function(){
+  var DAYS=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
+  var FULL=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
+  var cfg={
+    fish:{name:'Fish',icon:'i-fish',max:2,unit:'serve',goal:'Aim for 2–3 serves a week (100 g cooked each).'},
+    red:{name:'Red meat',icon:'i-steak',max:2,unit:'serve',goal:'No more than 350–500 g cooked a week (65 g a serve).'},
+    eggs:{name:'Eggs',icon:'i-egg',max:3,unit:'egg',goal:'No more than 7 a week (up to 1 a day).'},
+    drink:{name:'Alcohol (standard drinks)',icon:'i-wine',max:6,unit:'drink',goal:'If you drink: no more than 10 a week and 4 on any day. None is fine.'}
+  };
+  var order=['fish','red','eggs','drink'];
+  var EX={fish:[0,1,0,0,1,0,0],red:[1,0,0,1,0,0,2],eggs:[0,0,1,0,0,2,2],drink:[0,0,0,0,0,0,0]};
+  function copy(o){var r={};order.forEach(function(k){r[k]=o[k].slice()});return r}
+  var state=copy(EX);
+  function sum(a){return a.reduce(function(x,y){return x+y},0)}
+  function pl(n,u){return n+' '+u+(n===1?'':'s')}
+
+  function evaluate(k){
+    var a=state[k],t=sum(a),r={level:'ok',msg:'',val:t,scale:1,zones:[],txt:''};
+    if(k==='fish'){
+      r.scale=Math.max(4,t);r.zones=[[2,3,'']];r.txt=pl(t,'serve')+', '+(t*100)+' g cooked';
+      if(t<2){r.level='warn';r.msg='Room to add: aim for 2–3 serves'}
+      else if(t<=3){r.msg='Within guidance'}
+      else{r.level='warn';r.msg='More than the 2–3 serves suggested'}
+    }else if(k==='red'){
+      var g=t*65;r.val=g;r.scale=Math.max(600,g);r.zones=[[0,350,''],[350,500,'soft']];
+      r.txt=g+' g cooked ('+pl(t,'serve')+')';
+      if(g<=350){r.msg='Within guidance'}
+      else if(g<=500){r.level='warn';r.msg='Within the 350–500 g limit, near the top'}
+      else{r.level='over';r.msg='Over the 500 g weekly limit'}
+    }else if(k==='eggs'){
+      r.scale=Math.max(9,t);r.zones=[[0,7,'']];r.txt=pl(t,'egg');
+      if(t<=7){r.msg='Within guidance'}else{r.level='over';r.msg='Over the 7-a-week limit'}
+    }else{
+      var mx=Math.max.apply(null,a);r.scale=Math.max(12,t);r.zones=[[0,10,'']];r.txt=pl(t,'standard drink');
+      if(t>10&&mx>4){r.level='over';r.msg='Over 10 a week and over 4 on a day'}
+      else if(t>10){r.level='over';r.msg='Over the 10-a-week limit'}
+      else if(mx>4){r.level='over';r.msg='More than 4 on one day'}
+      else if(t===0){r.msg='None this week: well within guidance'}
+      else{r.msg='Within guidance'}
+    }
+    return r;
+  }
+  var mark={ok:'✓ ',warn:'! ',over:'✕ '};
+  function render(){
+    var html='',res={};
+    order.forEach(function(k){
+      var c=cfg[k],r=evaluate(k);res[k]=r;
+      var cells='';
+      for(var i=0;i<7;i++){
+        var n=state[k][i],over=(k==='drink'&&n>4);
+        var inner=n===0?'<span class="plus" aria-hidden="true">+</span>':'<span class="ico">'+new Array(Math.min(n,3)+1).join(ic(c.icon))+'</span><span class="cnt">'+(n>1?'×'+n:'')+'</span>';
+        cells+='<div class="day"><button type="button" class="cell'+(over?' over':'')+'" data-k="'+k+'" data-i="'+i+'" data-n="'+n+'" aria-label="'+FULL[i]+', '+c.name+': '+pl(n,c.unit)+(over?', over the daily limit of 4':'')+'. Press to change.">'+inner+'</button><small>'+DAYS[i]+'</small></div>';
+      }
+      var zones='';
+      r.zones.forEach(function(z){zones+='<div class="zone '+z[2]+'" style="left:'+(z[0]/r.scale*100)+'%;width:'+((z[1]-z[0])/r.scale*100)+'%"></div>'});
+      var fillw=Math.min(100,r.val/r.scale*100),labels;
+      if(k==='fish')labels='<span>0</span><span>target: 2–3 serves</span><span></span>';
+      else if(k==='red')labels='<span>0</span><span>350 g</span><span>500 g limit</span>';
+      else if(k==='eggs')labels='<span>0</span><span>limit: 7</span><span></span>';
+      else labels='<span>0</span><span>limit: 10</span><span></span>';
+      html+='<div class="prow"><div class="prow-head"><h3>'+ic(c.icon)+c.name+'</h3><span class="pill '+r.level+'">'+mark[r.level]+r.msg+'</span></div>'+
+        '<p class="goal">'+c.goal+' <b>This week: '+r.txt+'.</b></p>'+
+        '<div class="days">'+cells+'</div>'+
+        '<div class="meter" aria-hidden="true">'+zones+'<div class="mfill '+(r.level==='ok'?'':r.level)+'" style="width:'+fillw+'%"></div></div>'+
+        '<div class="mlabels" aria-hidden="true">'+labels+'</div></div>';
+    });
+    $('#rows').innerHTML=html;
+    var within=0,overs=[],warns=[];
+    order.forEach(function(k){
+      var nm=cfg[k].name.split(' (')[0].toLowerCase();
+      if(res[k].level==='ok')within++;else if(res[k].level==='over')overs.push(nm);else warns.push(nm);
+    });
+    var v=$('#verdict'),txt;
+    v.className='verdict'+(overs.length?' bad':(within<4?' some':''));
+    if(overs.length)txt='Over the weekly guidance for: '+overs.join(', ')+'. Tap days to bring it down.';
+    else if(within===4)txt='All four are within the draft guidance this week.';
+    else txt=within+' of 4 within guidance. Worth a look: '+warns.join(', ')+'.';
+    v.innerHTML='<span aria-hidden="true" style="font-size:1.4rem">'+(overs.length?'⚠️':(within===4?'✅':'👀'))+'</span><span></span>';
+    v.lastChild.textContent=txt;
+  }
+  $('#rows').addEventListener('click',function(e){
+    var b=e.target.closest('.cell');if(!b)return;
+    var k=b.dataset.k,i=+b.dataset.i,c=cfg[k];
+    state[k][i]=state[k][i]>=c.max?0:state[k][i]+1;
+    render();
+    var again=document.querySelector('.cell[data-k="'+k+'"][data-i="'+i+'"]');if(again)again.focus();
+  });
+  $('#reset-example').addEventListener('click',function(){state=copy(EX);render()});
+  $('#clear-week').addEventListener('click',function(){order.forEach(function(k){state[k]=[0,0,0,0,0,0,0]});render()});
+  render();
+})();
+
+/* gauges: half-circle, scale 0-20% of energy */
+(function(){
+  function pt(a,r){return [(100+r*Math.cos(a)).toFixed(2),(110-r*Math.sin(a)).toFixed(2)]}
+  function arc(f0,f1,r,w,col){
+    var p0=pt(Math.PI*(1-f0),r),p1=pt(Math.PI*(1-f1),r);
+    return '<path d="M'+p0.join(' ')+' A'+r+' '+r+' 0 0 1 '+p1.join(' ')+'" fill="none" stroke="'+col+'" stroke-width="'+w+'"/>';
+  }
+  function tick(f,w,dash){
+    var a=Math.PI*(1-f),p=pt(a,92),q=pt(a,56);
+    return '<line x1="'+p[0]+'" y1="'+p[1]+'" x2="'+q[0]+'" y2="'+q[1]+'" stroke="#143d25" stroke-width="'+w+'"'+(dash?' stroke-dasharray="3 2"':'')+'/>';
+  }
+  function lab(f,t,anchor,dx){
+    var p=pt(Math.PI*(1-f),102);
+    return '<text x="'+(+p[0]+dx)+'" y="'+(+p[1]-2)+'" font-size="11" font-weight="700" fill="#143d25" text-anchor="'+anchor+'">'+t+'</text>';
+  }
+  function gauge(el,max,limit,markAt){
+    var f=limit/max,s=arc(0,f,74,20,'#7fb069');
+    if(markAt)s+=arc(0,markAt/max,74,20,'#2f7a46');
+    s+=arc(f,1,74,20,'#e9a89a')+tick(f,3,false);
+    if(markAt)s+=tick(markAt/max,2,true)+lab(markAt/max,markAt+'%','end',-6);
+    s+=lab(f,limit+'%','start',6);
+    s+='<text x="26" y="124" font-size="10" fill="#4d5b50" text-anchor="middle">0%</text><text x="174" y="124" font-size="10" fill="#4d5b50" text-anchor="middle">'+max+'%</text>';
+    el.innerHTML=s;
+  }
+  gauge($('[data-g="satfat"]'),20,10,0);
+  gauge($('[data-g="sugar"]'),20,10,5);
+})();
+
+/* flip tiles */
+document.querySelectorAll('.flip').forEach(function(b){
+  b.addEventListener('click',function(){b.setAttribute('aria-expanded',b.getAttribute('aria-expanded')==='true'?'false':'true')});
+});
+
+/* tabs */
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function sel(t,focus){
+    tabs.forEach(function(x){
+      var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;
+      document.getElementById(x.getAttribute('aria-controls')).hidden=!on;
+    });
+    if(focus)t.focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){sel(t)});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight')sel(tabs[(i+1)%tabs.length],true);
+      else if(e.key==='ArrowLeft')sel(tabs[(i+tabs.length-1)%tabs.length],true);
+      else if(e.key==='Home')sel(tabs[0],true);
+      else if(e.key==='End')sel(tabs[tabs.length-1],true);
+    });
+  });
+})();
+
+/* days left until 5pm AEDT, 18 Feb 2027 */
+(function(){
+  var end=new Date('2027-02-18T17:00:00+11:00').getTime(),el=$('#days-left');
+  var d=Math.ceil((end-Date.now())/864e5);
+  if(d>1)el.textContent=d+' days left to comment';
+  else if(d===1)el.textContent='Closes tomorrow';
+  else if(end>Date.now())el.textContent='Closes today at 5pm AEDT';
+  else el.textContent='The consultation has closed';
+})();
+
+/* share */
+$('#share').addEventListener('click',function(){
+  var url=location.href.split('#')[0],btn=$('#share');
+  if(navigator.share){navigator.share({title:document.title,url:url}).catch(function(){})}
+  else if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){btn.textContent='Link copied ✓';$('#share-msg').textContent='Link copied';setTimeout(function(){btn.textContent='Share this page'},2000)})}
+  else{window.prompt('Copy this link',url)}
+});
+})();
+</script>
+</body>
+</html>
