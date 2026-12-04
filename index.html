@@ -47,7 +47,7 @@ h2{font-size:clamp(1.7rem,5.4vw,2.6rem);color:var(--green-d)}
 h3{font-size:1.2rem}
 p{margin:.5rem 0}
 .eyebrow{font:700 .78rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--tomato);margin-bottom:.7rem}
-section{padding:3.2rem 0}
+section{padding:3.2rem 0;scroll-margin-top:48px}
 .sec-head{max-width:46rem;margin-bottom:1.6rem}
 .sec-head p{color:var(--muted);font-size:1.05rem}
 .card{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:1.1rem}
@@ -861,7 +861,7 @@ function ic(id){return '<svg class="i" aria-hidden="true" focusable="false"><use
     });
     var v=$('#verdict'),txt;
     v.className='verdict'+(overs.length?' bad':(within<4?' some':''));
-    if(overs.length)txt='Over the weekly guidance for: '+overs.join(', ')+'. Tap days to bring it down.';
+    if(overs.length)txt='Over the guidance for: '+overs.join(', ')+'. Tap days to bring it down.';
     else if(within===4)txt='All four are within the draft guidance this week.';
     else txt=within+' of 4 within guidance. Worth a look: '+warns.join(', ')+'.';
     v.innerHTML='<span aria-hidden="true" style="font-size:1.4rem">'+(overs.length?'⚠️':(within===4?'✅':'👀'))+'</span><span></span>';
@@ -936,9 +936,9 @@ document.querySelectorAll('.flip').forEach(function(b){
 /* days left until 5pm AEDT, 18 Feb 2027 */
 (function(){
   var end=new Date('2027-02-18T17:00:00+11:00').getTime(),el=$('#days-left');
-  var d=Math.ceil((end-Date.now())/864e5);
+  var d=Math.floor((end-Date.now())/864e5);
   if(d>1)el.textContent=d+' days left to comment';
-  else if(d===1)el.textContent='Closes tomorrow';
+  else if(d===1)el.textContent='1 day left to comment';
   else if(end>Date.now())el.textContent='Closes today at 5pm AEDT';
   else el.textContent='The consultation has closed';
 })();
